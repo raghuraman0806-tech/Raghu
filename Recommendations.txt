@@ -1,0 +1,15 @@
+
+
+
+
+The most important business insights found are
+
+Gradewise default rate show that as the grade goes down the bad loan was high as well. For example Grade G has 66% default rate versus Grade A has only 3%.
+Also noticed that loan default amount as an aggregate in lower grades. For example, even if Grade G has a percent has highest loan default, but as when compared with the default loan amount, it is still smaller than Grade D. In other words, bank has less risk as total amount given to Grade G versus Grade C.
+
+Actionable recommendation
+Please start calling the customers to give a break on their loans interest rates even though it is financially hurting the lenders in short term, it creates a trust 
+among borrowers to use the same lender again and/or will create a great goodwill for recommendation.
+
+
+
